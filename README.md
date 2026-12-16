@@ -2,6 +2,8 @@
 
 **Credit: Dr. Natalia Favila**
 
+[Link to Jupyterlite](https://github.com/sangeethankumar/Python-Interneurons-Workshop-2026)
+
 This repository contains the Python course material for analysing interneuron calcium imaging data if you want to use on local machine.
 
 Follow the instructions below to run the notebook locally on your computer. The course environment uses **Python 3.12** and supports Windows (64-bit), macOS (Intel and Apple Silicon) and Linux (x86-64).
